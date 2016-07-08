@@ -1,1 +1,3 @@
-Essa é a Wiki do projeto
+This is the SDI documentation.
+
+Here you will find all the information needed to use the SDI.
